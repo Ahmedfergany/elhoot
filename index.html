@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>خدماتي - الإكسسوارات والكاش والصيانة</title>
-    <!-- Font Awesome 6 (Free) -->
+    <title>عالم الجوال - إكسسوارات، كاش، صيانة</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- Google Fonts - Tajawal (Modern Arabic) -->
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
     <style>
         * {
@@ -14,7 +12,6 @@
             padding: 0;
             box-sizing: border-box;
         }
-
         body {
             font-family: 'Tajawal', sans-serif;
             background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
@@ -22,13 +19,10 @@
             padding: 24px 16px 60px;
             line-height: 1.5;
         }
-
         .container {
             max-width: 1200px;
             margin: 0 auto;
         }
-
-        /* Header / Hero */
         .hero {
             text-align: center;
             margin-bottom: 40px;
@@ -39,7 +33,6 @@
             box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
             border: 1px solid rgba(255,255,255,0.6);
         }
-
         .hero h1 {
             font-size: 2.4rem;
             font-weight: 800;
@@ -49,7 +42,6 @@
             color: transparent;
             letter-spacing: -0.5px;
         }
-
         .hero p {
             font-size: 1.1rem;
             color: #475569;
@@ -58,8 +50,6 @@
             margin-left: auto;
             margin-right: auto;
         }
-
-        /* القسم الرئيسي */
         .section {
             background: white;
             border-radius: 36px;
@@ -69,11 +59,9 @@
             transition: transform 0.2s ease;
             border: 1px solid #f1f5f9;
         }
-
         .section:hover {
             transform: translateY(-3px);
         }
-
         .section-header {
             display: flex;
             align-items: center;
@@ -82,7 +70,6 @@
             padding-bottom: 16px;
             margin-bottom: 28px;
         }
-
         .section-header i {
             font-size: 2rem;
             color: #3b82f6;
@@ -90,21 +77,16 @@
             padding: 10px;
             border-radius: 20px;
         }
-
         .section-header h2 {
             font-size: 1.8rem;
             font-weight: 700;
             color: #0f172a;
         }
-
-        /* شبكة المنتجات / الخدمات */
         .products-grid, .cash-grid, .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
             gap: 24px;
         }
-
-        /* البطاقات العامة */
         .card {
             background: #ffffff;
             border-radius: 24px;
@@ -114,24 +96,20 @@
             box-shadow: 0 5px 12px rgba(0,0,0,0.02);
             text-align: center;
         }
-
         .card:hover {
             border-color: #cbdffc;
             box-shadow: 0 20px 25px -12px rgba(59,130,246,0.15);
         }
-
         .card-icon {
             font-size: 2.6rem;
             color: #3b82f6;
             margin-bottom: 14px;
         }
-
         .card h3 {
             font-size: 1.4rem;
             font-weight: 700;
             margin-bottom: 8px;
         }
-
         .price {
             font-weight: 800;
             color: #10b981;
@@ -142,7 +120,6 @@
             border-radius: 40px;
             margin: 12px 0;
         }
-
         .btn-wa {
             display: inline-flex;
             align-items: center;
@@ -161,23 +138,18 @@
             cursor: pointer;
             width: auto;
         }
-
         .btn-wa i {
             font-size: 1.2rem;
         }
-
         .btn-wa:hover {
             background: #128C7E;
             transform: scale(1.02);
         }
-
-        /* القسم الخاص بـ "خدمات الكاش" مع عمودين */
         .cash-row {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 24px;
         }
-
         .cash-box {
             background: #f8fafc;
             border-radius: 24px;
@@ -185,7 +157,6 @@
             text-align: center;
             border: 1px solid #e2e8f0;
         }
-
         .cash-box h3 {
             font-size: 1.6rem;
             font-weight: 800;
@@ -195,15 +166,12 @@
             justify-content: center;
             gap: 12px;
         }
-
         .cash-box .deposit {
             color: #059669;
         }
         .cash-box .withdraw {
             color: #dc2626;
         }
-
-        /* شريط الاتصال السريع */
         .quick-wa {
             position: fixed;
             bottom: 25px;
@@ -226,15 +194,12 @@
             background: #128C7E;
             transform: scale(1.05);
         }
-
-        /* الفوتر */
         .footer {
             text-align: center;
             margin-top: 40px;
             color: #64748b;
             font-size: 0.85rem;
         }
-
         @media (max-width: 700px) {
             .cash-row {
                 grid-template-columns: 1fr;
@@ -250,85 +215,76 @@
     </style>
 </head>
 <body>
-
 <div class="container">
-    <!-- الهيدر الترحيبي -->
     <div class="hero">
-        <h1><i class="fas fa-store"></i> متجري المتكامل</h1>
+        <h1><i class="fas fa-store"></i> عالم الجوال</h1>
         <p>إكسسوارات أصلية | خدمات كاش فورية | صيانة محترفة — تواصل بنقرة واحدة عبر واتساب</p>
     </div>
 
-    <!-- القسم 1: بيع الإكسسوارات -->
+    <!-- قسم الإكسسوارات -->
     <div class="section">
         <div class="section-header">
             <i class="fas fa-mobile-alt"></i>
             <h2>📱 إكسسوارات الموبايل</h2>
         </div>
         <div class="products-grid">
-            <!-- منتج 1 -->
             <div class="card">
                 <div class="card-icon"><i class="fas fa-charging-station"></i></div>
                 <h3>شاحن سريع 65W</h3>
                 <p>يدعم الشحن الفائق + كابل Type-C طويل</p>
                 <div class="price">180 ج.م</div>
-                <a href="https://wa.me/201234567890?text=السلام+عليكم+أريد+شراء+شاحن+65W" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
+                <a href="https://wa.me/201030979260?text=السلام+عليكم+أريد+شراء+شاحن+65W" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
             </div>
-            <!-- منتج 2 -->
             <div class="card">
                 <div class="card-icon"><i class="fas fa-headphones"></i></div>
                 <h3>سماعة بلوتوث TWS</h3>
                 <p>عزل ضوضاء، بطارية 24 ساعة، تصميم أنيق</p>
                 <div class="price">350 ج.م</div>
-                <a href="https://wa.me/201234567890?text=أريد+شراء+سماعة+TWS" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
+                <a href="https://wa.me/201030979260?text=أريد+شراء+سماعة+TWS" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
             </div>
-            <!-- منتج 3 -->
             <div class="card">
                 <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
                 <h3>جراب حماية عسكري</h3>
                 <p>جميع الموديلات (آيفون وسامسونج)</p>
                 <div class="price">120 ج.م</div>
-                <a href="https://wa.me/201234567890?text=أريد+جراب+حماية+لموبيلي" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
+                <a href="https://wa.me/201030979260?text=أريد+جراب+حماية+لموبيلي" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
             </div>
-            <!-- منتج 4 -->
             <div class="card">
                 <div class="card-icon"><i class="fas fa-car"></i></div>
                 <h3>حامل سيارة مغناطيسي</h3>
                 <p>قوي الثبات، يدور 360 درجة</p>
                 <div class="price">95 ج.م</div>
-                <a href="https://wa.me/201234567890?text=أريد+حامل+سيارة+مغناطيسي" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
+                <a href="https://wa.me/201030979260?text=أريد+حامل+سيارة+مغناطيسي" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب عبر واتساب</a>
             </div>
         </div>
     </div>
 
-    <!-- القسم 2: خدمات الكاش (إيداع وسحب) - حسب ما طلبت بالضبط -->
+    <!-- قسم الكاش (إيداع وسحب) -->
     <div class="section">
         <div class="section-header">
             <i class="fas fa-money-bill-wave"></i>
             <h2>💰 خدمات الكاش (إيداع وسحب)</h2>
         </div>
         <div class="cash-row">
-            <!-- عمود الإيداع -->
             <div class="cash-box">
                 <h3><i class="fas fa-arrow-down deposit"></i> <span class="deposit">إيداع كاش</span></h3>
                 <p><i class="fas fa-check-circle" style="color:#10b981;"></i> أضف رصيد إلى محفظتك الرقمية / حسابك.</p>
                 <p><i class="fas fa-clock"></i> متاح 24 ساعة عبر فروعنا أو محصّلاتنا.</p>
-                <a href="https://wa.me/201234567890?text=أريد+إيداع+كاش+عن+طريق+خدماتكم" class="btn-wa" target="_blank" style="background:#059669;"><i class="fab fa-whatsapp"></i> طلب إيداع</a>
+                <a href="https://wa.me/201030979260?text=أريد+إيداع+كاش+عن+طريق+خدماتكم" class="btn-wa" target="_blank" style="background:#059669;"><i class="fab fa-whatsapp"></i> طلب إيداع</a>
             </div>
-            <!-- عمود السحب -->
             <div class="cash-box">
                 <h3><i class="fas fa-arrow-up withdraw"></i> <span class="withdraw">سحب كاش</span></h3>
                 <p><i class="fas fa-hand-holding-usd"></i> اسحب أرباحك أو رصيدك نقداً بأمان.</p>
                 <p><i class="fas fa-map-marker-alt"></i> استلام من المقر أو توصيل (للطلبات الكبيرة).</p>
-                <a href="https://wa.me/201234567890?text=أود+سحب+كاش+من+المحفظة" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب سحب</a>
+                <a href="https://wa.me/201030979260?text=أود+سحب+كاش+من+المحفظة" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> طلب سحب</a>
             </div>
         </div>
-        <!-- يمكن إضافة تفاصيل خدمة إضافية -->
         <div style="margin-top: 24px; text-align:center; background:#f1f5f9; border-radius: 28px; padding: 14px;">
             <i class="fas fa-shield-alt"></i> عمليات الإيداع والسحب آمنة وسريعة — فريق الدعم على واتساب رد فوري.
         </div>
     </div>
 
-    <!-- القسم 3: الصيانة - مع ربط بمشكلة محددة -->
+    <!-- قسم الصيانة -->
     <div class="section">
         <div class="section-header">
             <i class="fas fa-tools"></i>
@@ -339,31 +295,30 @@
                 <i class="fas fa-mobile-alt card-icon"></i>
                 <h3>صيانة شاشات</h3>
                 <p>تبديل شاشات (آيفون، سامسونج، شاومي) بقطع أصلية وضمان.</p>
-                <a href="https://wa.me/201234567890?text=أحتاج+صيانة+شاشة+موبايلي" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> استشارة واتساب</a>
+                <a href="https://wa.me/201030979260?text=أحتاج+صيانة+شاشة+موبايلي" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> استشارة واتساب</a>
             </div>
             <div class="card">
                 <i class="fas fa-battery-full card-icon"></i>
                 <h3>بطاريات وشحن</h3>
                 <p>تغيير بطاريات، حل مشاكل الشحن والطوارئ.</p>
-                <a href="https://wa.me/201234567890?text=مشكلة+في+بطارية+الجهاز" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> تواصل للصيانة</a>
+                <a href="https://wa.me/201030979260?text=مشكلة+في+بطارية+الجهاز" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> تواصل للصيانة</a>
             </div>
             <div class="card">
                 <i class="fas fa-microchip card-icon"></i>
                 <h3>مكونات داخلية</h3>
                 <p>بوردة، مايك، سماعة داخلية، منفذ شحن.</p>
-                <a href="https://wa.me/201234567890?text=عاوز+صيانة+قطعة+داخلية+في+الموبايل" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> احجز موعد صيانة</a>
+                <a href="https://wa.me/201030979260?text=عاوز+صيانة+قطعة+داخلية+في+الموبايل" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> احجز موعد صيانة</a>
             </div>
             <div class="card">
                 <i class="fas fa-laptop-code card-icon"></i>
-                <h3>برامج و أعطال سوفت وير</h3>
+                <h3>برامج وأعطال سوفت وير</h3>
                 <p>فتح قفل، تحديث، إصلاح أعطال النظام.</p>
-                <a href="https://wa.me/201234567890?text=عندي+مشكلة+سوفت+وير" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> استفسار سريع</a>
+                <a href="https://wa.me/201030979260?text=عندي+مشكلة+سوفت+وير" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> استفسار سريع</a>
             </div>
         </div>
     </div>
 
-    <!-- شريط اتصال عائم واتساب (لأي استفسار عام) -->
-    <a href="https://wa.me/201234567890?text=مرحباً%20...%20أحتاج%20مساعده%20بخصوص%20خدماتك" class="quick-wa" target="_blank">
+    <a href="https://wa.me/201030979260?text=مرحباً%20...%20أحتاج%20مساعده%20بخصوص%20خدماتك" class="quick-wa" target="_blank">
         <i class="fab fa-whatsapp"></i>
     </a>
 
@@ -371,6 +326,5 @@
         <p><i class="fas fa-hand-peace"></i> جميع الخدمات متاحة عبر الواتساب، الرد خلال دقائق. ✨ نسعد بخدمتك</p>
     </div>
 </div>
-
 </body>
 </html>
